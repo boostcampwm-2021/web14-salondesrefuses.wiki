@@ -9,6 +9,7 @@
 </ul>
 <h1>🎨 Design</h1>
 <ul>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/backlog">backlog</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/UI-UX-Design">UI/UX 설계</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/EERD-Design">EERD 설계</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/API-Design">API 설계</a></li>
