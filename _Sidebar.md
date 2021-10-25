@@ -6,6 +6,7 @@
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/Commit-Rule">커밋 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/Branch-Rule">브랜치 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/Naming-Rule">네이밍 룰</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/template">템플릿</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/JS-Rule">JS 룰</a></li>
 </ul>
 
