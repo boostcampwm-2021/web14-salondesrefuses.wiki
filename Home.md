@@ -8,7 +8,7 @@
 |------|---|---|------|
 |<img src="https://github.com/kykapple.png" width="80"> |<img src="https://github.com/illlama.png" width="80">|<img src="https://github.com/imnotmoon.png" width="80">|<img src="https://github.com/Alencion.png" width="80">|
 
-## 프로젝트 배경 및 의도
+## 프로젝트 배경 및 기획 의도
 
 - 덕수궁 옆 돌담길 벽전
 <div>
