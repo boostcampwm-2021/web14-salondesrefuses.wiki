@@ -14,7 +14,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/architecture">아키텍처</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1tSS4CYy7gDF0yCO1lnmJiywx3LuLvd1WjvFX_amzuuM/edit?usp=sharing">backlog</a></li>
-  <li><a href="https://www.figma.com/file/7Gxqi5IAo6ENNzHk2xzlFs/%EB%B2%BD%EC%A0%84?node-id=0%3A1">UI/UX 설계</a></li>
+  <li><a href="https://www.figma.com/file/7Gxqi5IAo6ENNzHk2xzlFs/%EB%B2%BD%EC%A0%84?node-id=3%3A18">UI/UX 설계</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/EERD-Design">EERD 설계</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/API-Design">API 설계</a></li>
 </ul>
