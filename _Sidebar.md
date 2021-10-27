@@ -21,16 +21,18 @@
 <h1>📕 스프린트 회의</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w1-sprint">1주차 스프린트</a></li>
+<!--
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w2-sprint">2주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w3-sprint">3주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w4-sprint">4주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w5-sprint">5주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w6-sprint">6주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w7-sprint">7주차 스프린트</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w8-sprint">8주차 스프린트</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w8-sprint">8주차 스프린트</a></li> -->
 </ul>
 <h1>📗 스프린트 회고</h1>
 <ul>
+<!--
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w1-sprint-retrospect">1주차 스프린트 회고</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w2-sprint-retrospect">2주차 스프린트 회고</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w3-sprint-retrospect">3주차 스프린트 회고</a></li>
@@ -39,6 +41,7 @@
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w6-sprint-retrospect">6주차 스프린트 회고</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w7-sprint-retrospect">7주차 스프린트 회고</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w8-sprint-retrospect">8주차 스프린트 회고</a></li>
+-->
 </ul>
 <h1>👥 스크럼 </h1>
 <ul>
