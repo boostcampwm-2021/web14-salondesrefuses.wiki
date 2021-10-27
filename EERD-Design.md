@@ -1,0 +1,3 @@
+## EERD - starUML
+
+![EERD](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5924b5a0-72ff-491e-99f0-c1bb27556087/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211027%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211027T131153Z&X-Amz-Expires=86400&X-Amz-Signature=761a845b0b20d4e3cee8a13773a4edc3ec965121c4c04801f7a1b1264b628190&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
