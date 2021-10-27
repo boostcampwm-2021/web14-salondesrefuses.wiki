@@ -30,7 +30,12 @@
 
 ### UI/UX
 
-- 글래스모피즘의 형태를 기반으로 두고 우리가 생각한 디자인에 녹여낼 수 있는 부분에 적용해보기!
+- [피그마 UI/UX](https://www.figma.com/file/7Gxqi5IAo6ENNzHk2xzlFs/%EB%B2%BD%EC%A0%84?node-id=3%3A18) 글래스모피즘의 형태를 기반으로 두고 우리가 생각한 디자인에 녹여낼 수 있는 부분에 적용해보기!
+
+
+### 백로그
+
+- [백로그](https://docs.google.com/spreadsheets/d/1tSS4CYy7gDF0yCO1lnmJiywx3LuLvd1WjvFX_amzuuM/edit?usp=sharing) 우리가 생각했던 기능을 작게 쪼개서 예상되는 작업 시간과 효율적인 업무 분담을 할 수 있도록 노력해보자!
 
 
 ## 프로젝트 다짐
