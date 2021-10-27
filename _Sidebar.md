@@ -43,4 +43,7 @@
 <h1>👥 스크럼 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1026">1026</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1027">1027</a></li>
+
+
 </ul>
