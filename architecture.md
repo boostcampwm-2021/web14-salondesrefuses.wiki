@@ -1,2 +1,2 @@
 ## 프로젝트 아키텍처
-![이미지](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f889019b-9006-44c2-a3a4-12bad1c1b0c9/NCP_CI_CD.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211029%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211029T002952Z&X-Amz-Expires=86400&X-Amz-Signature=af8d5b74e79bdca12093e043687d78e60702f32656484b42650a9110f3465ea4&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22NCP%2520CI_CD.png%22)
+![NCP CI_CD](https://user-images.githubusercontent.com/76088639/139373695-494fef0e-4919-40c4-812b-03063a48c2db.png)
