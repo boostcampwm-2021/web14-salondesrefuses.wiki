@@ -6,6 +6,7 @@
 4. [fe] 컴포넌트 및 컴포넌트 관련 파일 & 폴더명: PascalCase
 5. [fe] 페이지 컴포넌트 : kebab-case
 6. [be] NestJS : camelCase.dot.notation
+7. [be] 데이터베이스 테이블명, 칼럼명: snake_case
 7. 그외 파일명: camelCase
 8. 상수 : UPPERCASE_SNAKE_CASE
 9. 이미지 명: kebab-case
