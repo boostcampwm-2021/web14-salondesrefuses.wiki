@@ -19,4 +19,4 @@
 - ART_ON_SALE - 경매 등록한 작품
 
 
-![image](https://user-images.githubusercontent.com/76088639/139569884-f0b5d0e0-c3d8-4e60-bb09-7a382cea72ea.png)
+![image](https://user-images.githubusercontent.com/76088639/139626848-f411662c-8847-4e64-8949-b701b47a862c.png)
