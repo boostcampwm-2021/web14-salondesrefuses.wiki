@@ -21,8 +21,8 @@
 <h1>📕 스프린트 회의</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w1-sprint">1주차 스프린트</a></li>
-<!--
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w2-sprint">2주차 스프린트</a></li>
+<!--
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w3-sprint">3주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w4-sprint">4주차 스프린트</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/w5-sprint">5주차 스프린트</a></li>
