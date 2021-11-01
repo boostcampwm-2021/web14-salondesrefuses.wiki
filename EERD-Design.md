@@ -2,7 +2,7 @@
 
 - USER - 사용자
 
-- ART_WORK - 작품
+- ARTWORK - 작품
 
 - EXIBITION - 전시회
 
@@ -12,11 +12,9 @@
 
 - AUCTION_HISTORY - 경매 판매 히스토리
 
-- INTEREST_ART_WORK - 관심있는 작품
+- INTEREST_ARTWORK - 관심있는 작품
 
-- BID_ART_WORK - 경매/입찰 중인 작품
-
-- ART_ON_SALE - 경매 등록한 작품
+- ARTWORK_IN_BID - 현재 거래중인 작품
 
 
-![image](https://user-images.githubusercontent.com/76088639/139629850-1d83fdd3-16f0-4052-bc81-b0497f9184f7.png)
+![image](https://user-images.githubusercontent.com/76088639/139630192-5e755cb2-9a10-4334-868b-b51d1fb1ffdd.png)
