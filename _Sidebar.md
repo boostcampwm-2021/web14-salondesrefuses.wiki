@@ -49,4 +49,6 @@
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1027">1027</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1028">1028</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1029">1029</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1101">1101</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1102">1102</a></li>
 </ul>
