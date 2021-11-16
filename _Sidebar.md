@@ -57,5 +57,5 @@
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1109">1109</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1110">1110</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1111">1111</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1112">1112</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/scrum1115">1115</a></li>
 </ul>
