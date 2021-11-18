@@ -17,4 +17,4 @@
 - ARTWORK_IN_BID - 현재 거래중인 작품
 
 
-![image](https://user-images.githubusercontent.com/76088639/142401594-05619894-46bf-4b8f-8112-9c9e3417601d.png)
+![image](https://user-images.githubusercontent.com/76088639/142414036-0732999f-a11a-4d36-b65e-09cae347d245.png)
