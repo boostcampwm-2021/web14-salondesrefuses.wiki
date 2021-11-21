@@ -1,2 +1,2 @@
 ## 프로젝트 아키텍처
-![NCP CI_CD](https://user-images.githubusercontent.com/76088639/140269683-9731c269-6e62-4c5e-a4f7-daf863d52a16.png)
+![NCP CI_CD](https://user-images.githubusercontent.com/76088639/142767777-98d91918-7470-47a3-9e5a-c3ec32602b9c.png)
