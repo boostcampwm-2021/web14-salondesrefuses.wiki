@@ -15,7 +15,7 @@
 
 - 덕수궁 옆 돌담길 벽전
 <div>
-  <img width="300px" height="200px" alt="벽전 사진1" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d09a10ba-5cd3-49e3-816f-2123d93f65a9/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211025%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211025T152631Z&X-Amz-Expires=86400&X-Amz-Signature=2be00e918c9b5bf6c51e745fecd494aea5cd210f343a2a58596051c28273c57c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+  <img width="300px" height="200px" alt="벽전 사진1" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6c206930-78d6-4418-9ef5-2cb2553eaa26/%E1%84%87%E1%85%A7%E1%86%A8%E1%84%8C%E1%85%A5%E1%86%AB_%E1%84%89%E1%85%A1%E1%84%8C%E1%85%B5%E1%86%AB.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211124T131100Z&X-Amz-Expires=86400&X-Amz-Signature=a938ae4cf5349e7af14c352f123c66e836351276beba8628b6ae00b18b1c1ee1&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2587%25E1%2585%25A7%25E1%2586%25A8%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB%2520%25E1%2584%2589%25E1%2585%25A1%25E1%2584%258C%25E1%2585%25B5%25E1%2586%25AB.png%22&x-id=GetObject" />
   <img width="300px" height="200px" alt="벽전 사진2" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/535dfcc7-6f89-4e6d-afaf-2baba1669fb6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211025%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211025T152701Z&X-Amz-Expires=86400&X-Amz-Signature=d5b05f235025b7134df6f588a52e9257fca309fcb0380912836c11342feae761&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
 </div>
 
@@ -42,13 +42,3 @@
 
 ### 기술스택
 <img src="https://user-images.githubusercontent.com/53335940/139812138-13cbf166-9aa5-4e77-baae-afc40a65ebd5.png" width="500" />
-
-## 프로젝트 다짐
-
-1. 프론트, 백 나누지 말자!
-2. 우리는 코드로 말한다! PR은 결국 클린 코드! 주석 절대 안됨, console.log 절대 불가!! 🙅‍♂️
-3. 서로가 작성한 코드는 서로를 이해 시켜주기. 단순 복사붙여넣기 NO!!
-4. 테스트 코드 작성하기!
-5. 즐거운 분위기에서 코딩하기!
-6. TDD 학습 해보자! 
-7. 구현은 무조건 끝낸다!
