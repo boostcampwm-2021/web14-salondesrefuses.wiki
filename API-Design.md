@@ -1,7 +1,7 @@
 # OpenAPI
 [스웨거](http://salondesrefuses.kro.kr/swagger/)
 
-# 공통
+# ~~공통 v0.1.0~~ 스웨어 연동 이후 deprecated 됨.
 
 - path 최상단 prefix `/api` 로 한다.
 
