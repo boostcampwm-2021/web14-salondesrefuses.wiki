@@ -14,9 +14,6 @@
 - 서버 옥션 크론 - 옥션 종료시 성공 여부 에 따라 다시 돌리든. 에러처리하든하기..
 - 에디터 이미지가 박스 크기에 이미지가 꽉 차버리는 버그
 - 전시회 상세페이지 새로고침 시 console.log warning
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3c9a2d8e-03dc-43ee-a527-15ffbf60b126/Untitled.png)
-    
 - 전시회 리스트 페이지 popular 제거 - 동작안함.
 - 헤더 검색창 제거 - 동작안함
 - 마이페이지 스크롤 바 제거
