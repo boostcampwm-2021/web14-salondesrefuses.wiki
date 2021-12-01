@@ -23,6 +23,7 @@
 <ul>
   <li><a href="https://square-condition-da3.notion.site/b6e826ac0ca041518534e94f830f107f">글자색 결정</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/nest">Express를 쓰지 않고 NestJS를 쓰는 이유</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web14-salondesrefuses/wiki/nest-reason">Express를 쓰지 않고 NestJS를 쓰는 이유</a></li>
   <li><a href="https://square-condition-da3.notion.site/Custom-Suspense-fa60ed738a5f47b49887dab381609765">Custom Suspence 적용기</a></li>
   <li><a href="https://square-condition-da3.notion.site/Editor-e009bb2d7d4b4d74ad000e7e4b0e59e0">Editor 라이브러리 없이 개발</a></li>
   <li><a href="https://square-condition-da3.notion.site/253e6f87070c4033aaa2ee097e62a111">서버 성능 개선기</a></li>
